@@ -44,6 +44,10 @@
 **v**: verbose  
 **m**: a message is to follow
 
+### Show a diff of a given commit
+
+  git show <SHA of commit>
+
 ### Pull updates
 
     git pull
